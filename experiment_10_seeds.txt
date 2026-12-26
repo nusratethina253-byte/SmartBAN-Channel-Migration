@@ -1,0 +1,23 @@
+Experiment: 10 Random Seeds
+Seeds: 42-51
+Simulation duration: 100 seconds
+Measurement interval: 1 second
+
+Fixed Channel:
+Average quality: 0.774
+Poor-quality measurements: 28.71%
+Average switches: 0.00
+
+Threshold Migration:
+Average quality: 0.956
+Poor-quality measurements: 0.89%
+Average switches: 9.30
+
+Proposed Migration:
+Average quality: 0.898
+Poor-quality measurements: 9.41%
+Average switches: 7.80
+
+Proposed algorithm parameters:
+Required bad measurements: 2
+Minimum dwell time: 2 seconds
